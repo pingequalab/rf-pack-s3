@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RF PACK S3 for M5Stack StickS3 | Dual-Band CC1101 + nRF24L01 RF Module — PINGEQUA</title>
+  <meta name="description" content="RF PACK S3 is a dual-band RF expansion module for M5Stack StickS3. Features CC1101 (433MHz Sub-GHz) and nRF24L01 (2.4GHz). Bruce firmware compatible. Built by PINGEQUA — Precision Gear for Hackers."/>
+  <meta name="keywords" content="RF PACK S3, M5Stack StickS3, CC1101, nRF24L01, Bruce firmware, dual-band RF module, Sub-GHz 433MHz, 2.4GHz hacker module, PINGEQUA, RF expansion board"/>
+  <link rel="canonical" href="https://pingequalab.github.io/rf-pack-s3/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="RF PACK S3 for M5Stack StickS3 | PINGEQUA"/>
+  <meta property="og:description" content="Dual-band RF module with CC1101 (Sub-GHz) + nRF24L01 (2.4GHz). Bruce firmware ready. Plug-and-play for M5Stack StickS3."/>
+  <meta property="og:image" content="https://www.pingequa.com/cdn/shop/files/16.jpg?v=1773888499&width=1200"/>
+  <meta property="og:url" content="https://pingequalab.github.io/rf-pack-s3/"/>
+  <meta property="og:type" content="product"/>
+  <meta property="og:site_name" content="PINGEQUA"/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="RF PACK S3 for M5Stack StickS3 | PINGEQUA"/>
+  <meta name="twitter:description" content="Dual-band CC1101 + nRF24L01 RF module for M5Stack StickS3. Bruce firmware v1.14+ required."/>
+  <meta name="twitter:image" content="https://www.pingequa.com/cdn/shop/files/16.jpg?v=1773888499&width=1200"/>
+
+  <!-- JSON-LD: Product Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "RF PACK S3 for M5Stack StickS3",
+    "description": "Dual-band RF expansion module for M5Stack StickS3 featuring CC1101 (Sub-GHz/433MHz) and nRF24L01 (2.4GHz) with hardware auto-switching logic. Bruce firmware compatible.",
+    "image": "https://www.pingequa.com/cdn/shop/files/16.jpg?v=1773888499&width=1946",
+    "brand": {
+      "@type": "Brand",
+      "name": "PINGEQUA"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "28.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black",
+      "seller": {
+        "@type": "Organization",
+        "name": "PINGEQUA",
+        "url": "https://www.pingequa.com"
+      }
+    },
+    "additionalProperty": [
+      {"@type": "PropertyValue", "name": "Sub-GHz Chipset", "value": "CC1101"},
+      {"@type": "PropertyValue", "name": "2.4GHz Chipset", "value": "nRF24L01"},
+      {"@type": "PropertyValue", "name": "LDO Regulator", "value": "ME6211 500mA"},
+      {"@type": "PropertyValue", "name": "Required Firmware", "value": "Bruce v1.14+"},
+      {"@type": "PropertyValue", "name": "Compatible Device", "value": "M5Stack StickS3"}
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: FAQ Schema (GEO optimized) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What firmware does the RF PACK S3 require?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The RF PACK S3 requires Bruce firmware v1.14 or later. Do NOT use v1.12 or v1.13 — only v1.14+ includes the required SPI and power patches. Flash at bruce.computer/flasher."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do I see 'CC1101 NOT FOUND' on my M5Stack StickS3?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "This error occurs when using Bruce firmware v1.12 or v1.13. Upgrade to Bruce v1.14 or later at bruce.computer/flasher. These versions include the necessary SPI and power patches for the CC1101 module to be recognized."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the RF PACK S3 work with M5Stack Cardputer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The RF PACK S3 is designed specifically for the M5Stack StickS3. For M5Stack Cardputer, PINGEQUA offers the Hydra RF 424 Cap or Hydra RF 924 Pro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I configure CC1101 on Bruce firmware?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Navigate to: Menu → RF → CONFIG → RF MODULE → CC1101 (legacy). Make sure you are running Bruce v1.14 or later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the nRF24L01 need any configuration?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Simply activate the nRF24 module in Bruce firmware and it operates immediately — no additional configuration is required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What frequencies does the CC1101 support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The CC1101 supports multiple Sub-GHz frequencies including 315 MHz, 433 MHz, 868 MHz, and 915 MHz."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is soldering required to install RF PACK S3?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The RF PACK S3 is plug-and-play. Simply attach it to the M5Stack StickS3 expansion header — no soldering required."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="https://www.pingequa.com">PINGEQUA</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#specs">Specs</a>
+        <a href="#quickstart">Quick Start</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black" class="btn-nav">Buy $28.99</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="label">BY PINGEQUA</div>
+        <h1>RF PACK S3<br/><span class="sub">for M5Stack StickS3</span></h1>
+        <p class="tagline">Dual-Band RF Expansion — CC1101 (Sub-GHz) + nRF24L01 (2.4GHz)<br/>
+        Hardware auto-switching · Bruce firmware ready · Zero soldering</p>
+        <div class="badges">
+          <span class="badge green">Bruce v1.14+</span>
+          <span class="badge blue">433 MHz</span>
+          <span class="badge blue">2.4 GHz</span>
+          <span class="badge orange">CC1101 + nRF24L01</span>
+        </div>
+        <div class="hero-cta">
+          <a href="https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black" class="btn-primary">Buy Now — $28.99 USD</a>
+          <a href="https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support" class="btn-secondary">Setup Guide</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://www.pingequa.com/cdn/shop/files/16.jpg?v=1773888499&width=900"
+             alt="RF PACK S3 for M5Stack StickS3 — dual-band RF module by PINGEQUA"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2>Key Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon">📡</div>
+          <h3>Dual-Band RF</h3>
+          <p>CC1101 handles Sub-GHz bands (315 / 433 / 868 / 915 MHz). nRF24L01 covers the 2.4GHz spectrum. Both on a single board.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">⚡</div>
+          <h3>Hardware Auto-Switching</h3>
+          <p>Proprietary mutual-exclusion circuitry enables seamless transitions between chipsets — no physical toggle required.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🔧</div>
+          <h3>Bruce Firmware Ready</h3>
+          <p>Fully supported in Bruce v1.14+. CC1101 and NRF24 modules are natively recognized. Works with Marauder too.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🔋</div>
+          <h3>Stable Power Rail</h3>
+          <p>ME6211 500mA LDO regulator and 100µF Tantalum capacitor provide clean, stable voltage during RF transmissions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🔌</div>
+          <h3>Plug-and-Play</h3>
+          <p>Attaches directly to the M5Stack StickS3 expansion header. No soldering. No wires. No guesswork.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">📦</div>
+          <h3>Precision Fit</h3>
+          <p>Form factor matched exactly to the StickS3 footprint. Clean, compact, and pocket-sized.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-dark" id="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="https://www.pingequa.com/cdn/shop/files/16.jpg?v=1773888499&width=600" alt="RF PACK S3 front view"/>
+        <img src="https://www.pingequa.com/cdn/shop/files/2_9dfc0b73-0aeb-4d32-83e1-698d1aa7982d.jpg?v=1773888567&width=600" alt="RF PACK S3 installed on M5Stack StickS3"/>
+        <img src="https://www.pingequa.com/cdn/shop/files/7_82aa04b7-d4aa-4e99-b40f-7f88be9b0e7f.jpg?v=1773888567&width=600" alt="RF PACK S3 side view"/>
+        <img src="https://www.pingequa.com/cdn/shop/files/17.jpg?v=1773888567&width=600" alt="RF PACK S3 circuit detail"/>
+        <img src="https://www.pingequa.com/cdn/shop/files/14_7c2e19a7-ae2b-409f-891a-c2618c8ead23.jpg?v=1773888567&width=600" alt="RF PACK S3 with StickS3"/>
+        <img src="https://www.pingequa.com/cdn/shop/files/18.jpg?v=1773888567&width=600" alt="RF PACK S3 packaging"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section class="section" id="specs">
+    <div class="container">
+      <h2>Technical Specifications</h2>
+      <div class="tables-wrap">
+        <table>
+          <thead><tr><th>Parameter</th><th>CC1101</th><th>nRF24L01</th></tr></thead>
+          <tbody>
+            <tr><td>Frequency</td><td>315 / 433 / 868 / 915 MHz</td><td>2.400 – 2.525 GHz</td></tr>
+            <tr><td>Protocol</td><td>FSK / OOK / ASK</td><td>Enhanced ShockBurst</td></tr>
+            <tr><td>Configuration</td><td>Menu → RF → CONFIG → CC1101</td><td>None — activate and go</td></tr>
+            <tr><td>Use Cases</td><td>Sub-GHz capture, replay, analysis</td><td>Mousejacking, sniffing, spectrum</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <thead><tr><th>Component</th><th>Specification</th></tr></thead>
+          <tbody>
+            <tr><td>LDO Regulator</td><td>ME6211, 500mA</td></tr>
+            <tr><td>Capacitor</td><td>100µF Tantalum</td></tr>
+            <tr><td>Switching Logic</td><td>Hardware mutual exclusion</td></tr>
+            <tr><td>Host Device</td><td>M5Stack StickS3</td></tr>
+            <tr><td>Required Firmware</td><td>Bruce v1.14+</td></tr>
+            <tr><td>Price</td><td>$28.99 USD</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK START -->
+  <section class="section section-dark" id="quickstart">
+    <div class="container">
+      <h2>Quick Start</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Flash Bruce Firmware</h3>
+            <p>Flash Bruce v1.14 or later to your M5Stack StickS3.</p>
+            <p class="warning">⚠️ Do NOT use v1.12 or v1.13 — they lack SPI + power patches. You will see <code>CC1101 NOT FOUND</code>.</p>
+            <a href="https://bruce.computer/flasher" class="btn-link" target="_blank" rel="noopener">Flash at bruce.computer/flasher →</a>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Attach RF Board</h3>
+            <p>Plug the RF PACK S3 into the M5Stack StickS3 expansion header. No soldering required.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Configure Modules</h3>
+            <p><strong>CC1101 (Sub-GHz):</strong></p>
+            <code>Menu → RF → CONFIG → RF MODULE → CC1101 (legacy)</code>
+            <p style="margin-top:12px"><strong>nRF24L01 (2.4GHz):</strong></p>
+            <code>Activate nRF24 module — operational immediately, no config needed.</code>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <a href="https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support" class="btn-secondary" target="_blank" rel="noopener">Full Setup & Troubleshooting Guide →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <h2>FAQ</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What firmware is required for RF PACK S3?</summary>
+          <p>Bruce v1.14 or later. Do NOT use v1.12 or v1.13 — they are missing critical SPI and power patches. Flash at <a href="https://bruce.computer/flasher">bruce.computer/flasher</a>.</p>
+        </details>
+        <details>
+          <summary>Why do I see "CC1101 NOT FOUND"?</summary>
+          <p>This error means your Bruce firmware is too old. Upgrade to v1.14+ to resolve it. Only v1.14+ includes the patches required for CC1101 recognition.</p>
+        </details>
+        <details>
+          <summary>Does the nRF24L01 need configuration?</summary>
+          <p>No. Simply activate the nRF24 module in Bruce and it works immediately — no extra configuration needed.</p>
+        </details>
+        <details>
+          <summary>Is soldering required?</summary>
+          <p>No. The RF PACK S3 plugs directly into the M5Stack StickS3 expansion header.</p>
+        </details>
+        <details>
+          <summary>Does it work with M5Stack Cardputer?</summary>
+          <p>No — the RF PACK S3 is designed for the M5Stack StickS3. For Cardputer, see the <a href="https://www.pingequa.com/pages/wiki">Hydra RF series</a>.</p>
+        </details>
+        <details>
+          <summary>What Sub-GHz frequencies does CC1101 support?</summary>
+          <p>315 MHz, 433 MHz, 868 MHz, and 915 MHz.</p>
+        </details>
+        <details>
+          <summary>Can both CC1101 and nRF24L01 be active at the same time?</summary>
+          <p>No — hardware mutual-exclusion circuitry ensures only one chipset is active at a time, preventing interference. Switching is automatic.</p>
+        </details>
+        <details>
+          <summary>Where can I buy the RF PACK S3?</summary>
+          <p>Available at <a href="https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black">PINGEQUA Store</a> for $28.99 USD. Ships globally within 48 hours.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Expand Your RF Research?</h2>
+      <p>Get the RF PACK S3 for M5Stack StickS3 — $28.99 USD · Ships in 48hrs · 14-day returns</p>
+      <a href="https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black" class="btn-primary btn-large">Buy on PINGEQUA Store →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">PINGEQUA</div>
+          <p>Precision Gear for Hackers.<br/>
+          RF hardware for security researchers, educators, and makers worldwide.</p>
+          <a href="https://www.youtube.com/@PINGEQUA" class="footer-link">YouTube @PINGEQUA</a>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <a href="https://www.pingequa.com/pages/wiki" class="footer-link">RF PACK S3 (StickS3)</a><br/>
+          <a href="https://www.pingequa.com/pages/wiki" class="footer-link">Hydra RF 424 Cap (Cardputer)</a><br/>
+          <a href="https://www.pingequa.com/pages/wiki" class="footer-link">SWITCHBLADE RF (Flipper Zero)</a><br/>
+          <a href="https://www.pingequa.com/pages/wiki" class="footer-link">BW16 Devboard</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="https://www.pingequa.com/pages/wiki" class="footer-link">PINGEQUA Wiki</a><br/>
+          <a href="https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support" class="footer-link">Setup Guide</a><br/>
+          <a href="https://bruce.computer/flasher" class="footer-link">Bruce Firmware Flasher</a><br/>
+          <a href="https://github.com/pr3y/Bruce/wiki/" class="footer-link">Bruce Wiki</a><br/>
+          <a href="https://github.com/pingequalab/rf-pack-s3" class="footer-link">GitHub Repository</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="https://www.pingequa.com/policies/contact-information" class="footer-link">Contact</a><br/>
+          <a href="https://www.pingequa.com/policies/terms-of-service" class="footer-link">Terms of Service</a><br/>
+          <p style="margin-top:12px;font-size:0.8rem;opacity:0.5;">For educational and authorized research use only.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PINGEQUA. All rights reserved.</p>
+        <p>This page is hosted on <a href="https://github.com/pingequalab/rf-pack-s3">GitHub</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
