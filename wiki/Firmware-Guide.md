@@ -1,6 +1,6 @@
 # Firmware Guide — Bruce Firmware for RF PACK S3
 
-> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)** | [Back to Wiki Home](Home) | [Bruce Firmware Flasher](https://bruce.computer/flasher)
+> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)** | [Back to Wiki Home](Home) | [Bruce Firmware Flasher](https://bruce.computer/flasher)
 
 ---
 

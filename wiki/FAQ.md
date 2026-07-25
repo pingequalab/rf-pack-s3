@@ -1,22 +1,22 @@
 # FAQ — RF PACK S3 for M5Stack StickS3
 
-> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)** | [Back to Wiki Home](Home)
+> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)** | [Back to Wiki Home](Home)
 
 ---
 
 ## Purchasing & Compatibility
 
 **Q: Where can I buy the RF PACK S3?**  
-A: At the [PINGEQUA Store](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black) for $28.99 USD. Ships globally within 48 hours. Delivery: 7–15 business days.
+A: At the [PINGEQUA Store](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3) for $28.99 USD. Ships globally within 48 hours. Delivery: 7–15 business days.
 
 **Q: Does the RF PACK S3 work with the M5Stack Cardputer?**  
-A: No. The RF PACK S3 is designed exclusively for the **M5Stack StickS3**. For M5Stack Cardputer, PINGEQUA offers the [Hydra RF 424 Cap](https://www.pingequa.com/pages/wiki) and [Hydra RF 924 Pro](https://www.pingequa.com/pages/wiki).
+A: No. The RF PACK S3 is designed exclusively for the **M5Stack StickS3**. For M5Stack Cardputer, PINGEQUA offers the [Hydra RF 424 Cap](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3) and [Hydra RF 924 Pro](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3).
 
 **Q: Does it work with M5StickC Plus?**  
-A: No. The RF PACK S3 is only compatible with the M5Stack StickS3. PINGEQUA offers a separate [Stick RF 424](https://www.pingequa.com/pages/wiki) module for M5StickC Plus.
+A: No. The RF PACK S3 is only compatible with the M5Stack StickS3. PINGEQUA offers a separate [Stick RF 424](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3) module for M5StickC Plus.
 
 **Q: Does it work with Flipper Zero?**  
-A: No. For Flipper Zero, PINGEQUA offers the [SWITCHBLADE RF 3-in-1](https://www.pingequa.com/pages/wiki), [NRF24 & CC1101 2-in-1](https://www.pingequa.com/pages/wiki), and [BW16 Devboard](https://www.pingequa.com/pages/wiki).
+A: No. For Flipper Zero, PINGEQUA offers the [SWITCHBLADE RF 3-in-1](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3), [NRF24 & CC1101 2-in-1](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3), and [BW16 Devboard](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3).
 
 **Q: What is the return policy?**  
 A: 14 days for unused items in original condition. The warranty covers manufacturing defects and excludes damage from improper flashing or overvoltage.
@@ -78,7 +78,7 @@ A: Hardware mutual exclusion is more reliable — it eliminates timing issues an
 
 **Q: Where can I get help?**  
 A: 
-- [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support)
+- [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)
 - [YouTube @PINGEQUA](https://www.youtube.com/@PINGEQUA)
 - Email: [pingltd@hotmail.com](mailto:pingltd@hotmail.com)
 

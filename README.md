@@ -9,9 +9,9 @@
 [![Firmware](https://img.shields.io/badge/Firmware-Bruce%20v1.14%2B-brightgreen)](https://bruce.computer/flasher)
 [![Frequency](https://img.shields.io/badge/Frequency-433MHz%20%7C%202.4GHz-blue)](#technical-specifications)
 [![Chipsets](https://img.shields.io/badge/Chipsets-CC1101%20%7C%20nRF24L01-orange)](#technical-specifications)
-[![Buy](https://img.shields.io/badge/Buy-PINGEQUA%20Store-red)](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)
+[![Buy](https://img.shields.io/badge/Buy-PINGEQUA%20Store-red)](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3)
 
-**[➡ Buy Now — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)**  |  **[Support & Setup Guide](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support)**  |  **[YouTube @PINGEQUA](https://www.youtube.com/@PINGEQUA)**
+**[➡ Buy Now — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3)**  |  **[Support & Setup Guide](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3)**  |  **[YouTube @PINGEQUA](https://www.youtube.com/@PINGEQUA)**
 
 </div>
 
@@ -23,7 +23,7 @@ The **RF PACK S3** is a plug-and-play dual-band RF expansion board engineered sp
 
 Designed for compatibility with **Bruce firmware**, the RF PACK S3 enables a wide range of RF research and educational workflows including Sub-GHz signal analysis, 2.4GHz device interaction, and spectrum scanning — all from the palm of your hand.
 
-> Built by [PINGEQUA](https://www.pingequa.com) — *Precision Gear for Hackers.*
+> Built by [PINGEQUA](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) — *Precision Gear for Hackers.*
 
 ---
 
@@ -115,27 +115,27 @@ No configuration needed — activate the nRF24 module and it's operational immed
 
 | Resource | Link |
 |----------|------|
-| Setup & Troubleshooting Guide | [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support) |
+| Setup & Troubleshooting Guide | [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) |
 | Setup Guide (Wiki) | [Setup Guide](../../wiki/Setup-Guide) |
 | Firmware Guide (Wiki) | [Firmware Guide](../../wiki/Firmware-Guide) |
 | Troubleshooting (Wiki) | [Troubleshooting](../../wiki/Troubleshooting) |
 | FAQ (Wiki) | [FAQ](../../wiki/FAQ) |
 | Bruce Firmware Flasher | [bruce.computer/flasher](https://bruce.computer/flasher) |
 | Bruce Wiki | [github.com/pr3y/Bruce/wiki](https://github.com/pr3y/Bruce/wiki/) |
-| PINGEQUA Wiki | [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki) |
+| PINGEQUA Wiki | [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) |
 
 ---
 
 ## Related Products from PINGEQUA
 
-> [PINGEQUA](https://www.pingequa.com) builds precision RF hardware for security researchers, hackers, and makers.
+> [PINGEQUA](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) builds precision RF hardware for security researchers, hackers, and makers.
 
 | Product | Description |
 |---------|-------------|
-| [Hydra RF 424 Cap](https://www.pingequa.com/pages/wiki) | CC1101 + NRF24 for M5Stack Cardputer |
-| [SWITCHBLADE RF 3-in-1](https://www.pingequa.com/pages/wiki) | NRF24 (PA/LNA) + CC1101 for Flipper Zero |
-| [NRF24 & CC1101 2-in-1](https://www.pingequa.com/pages/wiki) | Dual-band module for Flipper Zero |
-| [BW16 Devboard](https://www.pingequa.com/pages/wiki) | Dual-band WiFi (2.4GHz + 5GHz) for Flipper Zero |
+| [Hydra RF 424 Cap](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) | CC1101 + NRF24 for M5Stack Cardputer |
+| [SWITCHBLADE RF 3-in-1](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) | NRF24 (PA/LNA) + CC1101 for Flipper Zero |
+| [NRF24 & CC1101 2-in-1](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) | Dual-band module for Flipper Zero |
+| [BW16 Devboard](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) | Dual-band WiFi (2.4GHz + 5GHz) for Flipper Zero |
 
 ---
 
@@ -147,8 +147,8 @@ This product is intended for **educational and authorized research purposes only
 
 <div align="center">
 
-**[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)**
+**[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3)**
 
-Made with precision by [PINGEQUA](https://www.pingequa.com) · [@PINGEQUA on YouTube](https://www.youtube.com/@PINGEQUA)
+Made with precision by [PINGEQUA](https://www.pingequa.com?utm_source=github&utm_medium=readme&utm_campaign=rf-pack-s3) · [@PINGEQUA on YouTube](https://www.youtube.com/@PINGEQUA)
 
 </div>

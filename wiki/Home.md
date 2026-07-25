@@ -1,6 +1,6 @@
 # RF PACK S3 for M5Stack StickS3 — Wiki
 
-> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)** | Built by [PINGEQUA](https://www.pingequa.com) — *Precision Gear for Hackers*
+> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)** | Built by [PINGEQUA](https://www.pingequa.com?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3) — *Precision Gear for Hackers*
 
 ---
 
@@ -25,7 +25,7 @@ The RF PACK S3 is designed to work out-of-the-box with **Bruce firmware v1.14+**
 | Bruce firmware version guide | [Firmware Guide](Firmware-Guide) |
 | Common errors & fixes | [Troubleshooting](Troubleshooting) |
 | Frequently asked questions | [FAQ](FAQ) |
-| Official support page | [PINGEQUA Support](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support) |
+| Official support page | [PINGEQUA Support](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3) |
 
 ---
 
@@ -46,7 +46,7 @@ The RF PACK S3 is designed to work out-of-the-box with **Bruce firmware v1.14+**
 
 ## Related Products
 
-PINGEQUA makes precision RF hardware for the hacker community. See the full lineup at [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki).
+PINGEQUA makes precision RF hardware for the hacker community. See the full lineup at [pingequa.com/pages/wiki](https://www.pingequa.com/pages/wiki?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3).
 
 | Product | For Device |
 |---------|-----------|

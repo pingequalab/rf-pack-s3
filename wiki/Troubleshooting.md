@@ -1,6 +1,6 @@
 # Troubleshooting — RF PACK S3 for M5Stack StickS3
 
-> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black)** | [Back to Wiki Home](Home) | [PINGEQUA Support](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support)
+> **[Buy RF PACK S3 — $28.99 USD](https://www.pingequa.com/products/m5stack-stick-s3-rf-pack-s3-v1-black?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)** | [Back to Wiki Home](Home) | [PINGEQUA Support](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)
 
 ---
 
@@ -67,7 +67,7 @@ The RF PACK S3 includes a **ME6211 500mA LDO** and a **100µF Tantalum capacitor
 1. Remove the RF board and confirm the StickS3 boots normally.
 2. Check the expansion connector for bent pins or debris.
 3. Re-seat the RF board carefully with the device powered off.
-4. If the issue persists after re-seating, contact [PINGEQUA support](https://www.pingequa.com/policies/contact-information).
+4. If the issue persists after re-seating, contact [PINGEQUA support](https://www.pingequa.com/policies/contact-information?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3).
 
 ---
 
@@ -85,7 +85,7 @@ The RF PACK S3 includes a **ME6211 500mA LDO** and a **100µF Tantalum capacitor
 
 ## Still Having Issues?
 
-- Visit the [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support)
+- Visit the [PINGEQUA Support Page](https://www.pingequa.com/pages/m5stack-stick-s3-rf-pack-s3-v1-module-support?utm_source=github&utm_medium=wiki&utm_campaign=rf-pack-s3)
 - Watch setup videos on [YouTube @PINGEQUA](https://www.youtube.com/@PINGEQUA)
 - Contact PINGEQUA at [pingltd@hotmail.com](mailto:pingltd@hotmail.com)
 
